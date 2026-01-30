@@ -2,6 +2,15 @@
   "name": "toks",
   "version": "0.1.0",
   "description": "Count tokens in files, like wc for LLMs",
+  "author": "Luigi Acerbi <luigi.acerbi@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lacerbi/toks.git"
+  },
+  "homepage": "https://github.com/lacerbi/toks#readme",
+  "bugs": {
+    "url": "https://github.com/lacerbi/toks/issues"
+  },
   "type": "module",
   "main": "dist/cli.js",
   "bin": {
