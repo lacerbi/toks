@@ -1,0 +1,32 @@
+{
+  "name": "toks",
+  "version": "0.1.0",
+  "description": "Count tokens in files, like wc for LLMs",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "toks": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "esbuild src/cli.ts --bundle --platform=node --format=esm --banner:js='#!/usr/bin/env node' --outfile=dist/cli.js",
+    "test": "npm run build && tsx --test tests/*.test.ts",
+    "prepublishOnly": "npm test"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": ["tokens", "tokenizer", "llm", "openai", "gpt", "cli"],
+  "license": "MIT",
+  "dependencies": {
+    "gpt-tokenizer": "^2.9.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.0.0"
+  }
+}
